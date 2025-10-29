@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Landing Page Tailwind Arul</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md sticky top-0">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-blue-600">ArulWeb</h1>
+      <ul class="hidden md:flex space-x-6 font-medium">
+        <li><a href="#" class="hover:text-blue-600 transition">Home</a></li>
+        <li><a href="#" class="hover:text-blue-600 transition">About</a></li>
+        <li><a href="#" class="hover:text-blue-600 transition">Services</a></li>
+        <li><a href="#" class="hover:text-blue-600 transition">Contact</a></li>
+      </ul>
+      <button class="md:hidden text-blue-600">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="text-center py-20 px-6 bg-gradient-to-r from-blue-500 to-indigo-600 text-white">
+    <h2 class="text-4xl md:text-5xl font-extrabold mb-4">Bikin Web Keren Pakai TailwindCSS 🚀</h2>
+    <p class="text-lg mb-6">Utility-first framework yang bikin styling jadi gampang dan cepet.</p>
+    <a href="#" class="bg-white text-blue-600 px-6 py-3 rounded-full font-semibold hover:bg-blue-100 transition">Mulai Sekarang</a>
+  </section>
+
+  <!-- Services -->
+  <section class="py-16 max-w-6xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-10 text-gray-800">Layanan Kami</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white shadow-lg rounded-2xl p-6 hover:-translate-y-2 transition">
+        <div class="text-blue-600 text-4xl mb-4">💻</div>
+        <h4 class="font-bold text-xl mb-2">Web Development</h4>
+        <p>Bikin tampilan web modern, cepat, dan responsif pakai Tailwind.</p>
+      </div>
+      <div class="bg-white shadow-lg rounded-2xl p-6 hover:-translate-y-2 transition">
+        <div class="text-blue-600 text-4xl mb-4">🎨</div>
+        <h4 class="font-bold text-xl mb-2">UI Design</h4>
+        <p>Desain antarmuka yang elegan dan enak dilihat di semua perangkat.</p>
+      </div>
+      <div class="bg-white shadow-lg rounded-2xl p-6 hover:-translate-y-2 transition">
+        <div class="text-blue-600 text-4xl mb-4">⚙️</div>
+        <h4 class="font-bold text-xl mb-2">Maintenance</h4>
+        <p>Rawat dan optimalkan website kamu biar tetap lancar & update.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-gray-300 text-center py-6">
+    <p>© 2025 ArulWeb. Dibuat dengan 💙 pakai TailwindCSS.</p>
+  </footer>
+
+</body>
+</html>
